@@ -132,6 +132,22 @@ The `file` command identifies file types. The `cat` command displays readable te
 - Command: `file ./*`
 - Learning: Learned how to identify file types.
 
+## Level 5 → Level 6
+
+**Commands:**
+- `ls`
+- `cd inhere`
+- `find . -type f -size 1033c ! -executable`
+- `cat ./maybehere07/.file2`
+
+**Output:**
+`./maybehere07/.file2`
+
+The file contained the password for Level 6 (not included for security).
+
+**What I learned:**
+The `find` command searches for files using conditions such as size and permissions.
+
 ## Level 6
 - Command: `find . -type f -size 1033c`
 - Learning: Learned how to search for files by size.
