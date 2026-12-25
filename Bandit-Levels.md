@@ -45,6 +45,22 @@ The `./` prefix allows us to access a file whose name is a hyphen (-).
 - Command: `cat ./-`
 - Learning: Learned how to read a file with a special character in its name.
 
+## Level 2 → Level 3
+
+**Command 1:**
+`ls`
+
+**Output:**
+`--spaces in this filename--`
+
+**Command 2:**
+`cat ./"--spaces in this filename--"`
+
+**Output:**
+Password for Level 3 (not included for security).
+
+**What I learned:**
+Quotation marks and `./` help access files with spaces and special characters in their names.
 ## Level 3
 - Command: `cat ./--spaces\ in\ this\ filename--`
 - Learning: Learned how to handle filenames containing spaces.
