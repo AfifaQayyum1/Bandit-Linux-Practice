@@ -1,0 +1,49 @@
+# Bandit Levels 0–10
+
+This file documents my practical work on OverTheWire Bandit.
+
+## Level 0
+- Command: `ssh bandit0@bandit.labs.overthewire.org -p 2220`
+- Learning: Learned how to connect to a remote Linux machine using SSH.
+
+## Level 1
+- Command: `cat readme`
+- Learning: Learned how to read a file using the cat command.
+
+## Level 2
+- Command: `cat ./-`
+- Learning: Learned how to read a file with a special character in its name.
+
+## Level 3
+- Command: `cat ./--spaces\ in\ this\ filename--`
+- Learning: Learned how to handle filenames containing spaces.
+
+## Level 4
+- Command: `cd inhere`
+- Learning: Learned how to navigate directories and find hidden files.
+
+## Level 5
+- Command: `file ./*`
+- Learning: Learned how to identify file types.
+
+## Level 6
+- Command: `find . -type f -size 1033c`
+- Learning: Learned how to search for files by size.
+
+## Level 7
+- Command: `find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null`
+- Learning: Learned how to search files using ownership, group, and size.
+
+## Level 8
+- Command: `grep "millionth" data.txt`
+- Learning: Learned how to search for specific text in a file.
+
+## Level 9
+- Command: `sort data.txt | uniq -u`
+- Learning: Learned how to identify unique lines.
+
+## Level 10
+- Command: `strings data.txt | grep "=="`
+- Learning: Learned how to extract readable text from a file.
+- Also practiced: `base64 -d data.txt`
+- Learning: Learned how to decode Base64 data.
