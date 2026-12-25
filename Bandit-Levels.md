@@ -194,6 +194,23 @@ The grep command searches for specific words or patterns inside a file.
 - Command: `grep "millionth" data.txt`
 - Learning: Learned how to search for specific text in a file.
 
+## Level 8 → Level 9
+
+**Command 1:**
+`ls`
+
+**Output:**
+`data.txt`
+
+**Command 2:**
+`sort data.txt | uniq -u`
+
+**Output:**
+One unique line containing the Level 9 password (not included).
+
+**What I learned:**
+The sort command arranges lines, while uniq -u displays lines that occur only once.
+
 ## Level 9
 - Command: `sort data.txt | uniq -u`
 - Learning: Learned how to identify unique lines.
