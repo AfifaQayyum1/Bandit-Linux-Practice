@@ -173,6 +173,23 @@ The find command can search files by owner, group and size. The `2>/dev/null` pa
 - Command: `find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null`
 - Learning: Learned how to search files using ownership, group, and size.
 
+## Level 7 → Level 8
+
+**Command 1:**
+`ls`
+
+**Output:**
+`data.txt`
+
+**Command 2:**
+`grep "millionth" data.txt`
+
+**Output:**
+Line containing the word `millionth` and the Level 8 password (password not included).
+
+**What I learned:**
+The grep command searches for specific words or patterns inside a file.
+
 ## Level 8
 - Command: `grep "millionth" data.txt`
 - Learning: Learned how to search for specific text in a file.
