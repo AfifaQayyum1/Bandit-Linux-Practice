@@ -42,3 +42,8 @@ The following commands were practiced during the challenges:
 ## Disclaimer
 
 All activities were performed only on the official OverTheWire Bandit practice environment for educational purposes. No unauthorized systems were accessed or tested.
+
+
+## Bandit Level Details
+
+This section contains the commands, outputs, and learning notes from each completed level.
