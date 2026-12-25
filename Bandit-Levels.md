@@ -52,3 +52,17 @@ This file documents my practical work on OverTheWire Bandit.
 Through Bandit Levels 0–10, I practiced Linux commands for file navigation, reading files, searching, identifying file types, filtering text, and decoding Base64 data.
 
 All activities were performed only on the official OverTheWire Bandit practice range. No other systems were tested.
+
+## Level 10 - Additional File Information
+
+Command: `ls -l`
+
+Output: `-rw-r----- 1 bandit11 bandit10 69 data.txt`
+
+Learning: Learned how Linux displays file ownership, permissions, and file size.
+
+Command: `file data.txt`
+
+Output: `data.txt: ASCII text`
+
+Learning: Learned how to identify a file's type.
