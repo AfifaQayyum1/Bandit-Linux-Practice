@@ -152,6 +152,23 @@ The `find` command searches for files using conditions such as size and permissi
 - Command: `find . -type f -size 1033c`
 - Learning: Learned how to search for files by size.
 
+## Level 6 → Level 7
+
+**Command:**
+`find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null`
+
+**Output:**
+`/var/lib/dpkg/info/bandit7.password`
+
+**Command:**
+`cat /var/lib/dpkg/info/bandit7.password`
+
+**Output:**
+Password for Level 7 (not included for security).
+
+**What I learned:**
+The find command can search files by owner, group and size. The `2>/dev/null` part hides error messages.
+
 ## Level 7
 - Command: `find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null`
 - Learning: Learned how to search files using ownership, group, and size.
