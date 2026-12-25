@@ -1,35 +1,35 @@
-Bandit Linux Practice
+# Bandit Linux Practice
 
 My cybersecurity learning journey through OverTheWire Bandit challenges.
 
-About the Project
+## About the Project
 
 This project is part of my cybersecurity learning journey. I used the OverTheWire Bandit practice range to learn Linux commands and basic cybersecurity concepts through hands-on practice.
 
-What is Bandit?
+## What is Bandit?
 
 OverTheWire Bandit is a beginner-friendly Linux wargame designed to teach command-line skills, file handling, and basic security concepts.
 
-Levels Completed (0–10)
+## Levels Completed (0–10)
 
 Successfully practiced Bandit Levels 0–10.
 
-Commands Used
+## Commands Used
 
 The following commands were practiced during the challenges:
 
-- "ssh" — connecting to remote Bandit levels.
-- "ls" and "ls -la" — listing files and directories.
-- "cat" — reading file contents.
-- "cd" — navigating directories.
-- "file" — identifying file types.
-- "find" — searching for files.
-- "grep" — finding specific text.
-- "sort" and "uniq" — sorting and identifying unique lines.
-- "strings" — extracting readable text.
-- "base64 -d" — decoding Base64 content.
-
-What I Learned
+- `cd` — navigating directories.
+- `file` — identifying file types.
+- `find` — searching for files.
+- `grep` — finding specific text.
+- `sort` and `uniq` — sorting and identifying unique lines.
+- `strings` — extracting readable text.
+- `base64 -d` — decoding Base64 content.
+- `ssh` — connecting to remote Bandit levels.
+- `ls` and `ls -la` — listing files and directories.
+- `cat` — reading file contents.
+  
+## What I Learned
 
 - How to connect to remote Linux systems using SSH.
 - How to navigate Linux directories.
@@ -39,6 +39,6 @@ What I Learned
 - How to filter and process text.
 - How to decode Base64 data.
 
-Disclaimer
+## Disclaimer
 
 All activities were performed only on the official OverTheWire Bandit practice environment for educational purposes. No unauthorized systems were accessed or tested.
