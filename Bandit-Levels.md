@@ -143,7 +143,7 @@ I learned how to search for files by size and exclude executable files using "fi
 find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null
 
 ### Output:
-### The command located:
+The command located:
 "/var/lib/dpkg/info/bandit7.password"
 
 ## Additional Command:
@@ -209,10 +209,10 @@ I learned how to extract readable text from a file containing non-text data usin
 
 ### Commands:
 
-ls
-ls -l
-file data.txt
-base64 -d data.txt
+- "ls"
+- "ls -l"
+- "file data.txt"
+- "base64 -d data.txt"
 
 ### Output:
 
@@ -222,13 +222,14 @@ base64 -d data.txt
 - "base64 -d data.txt" decoded the content and displayed the next level's password.
 
 ### What I Learned:
+
 I learned how to decode Base64-encoded data using "base64 -d". I also practised checking file permissions, ownership, and file types.
 
 ---
 
 ## Learning Summary
 
-## Through Bandit Levels 0–10, I practised:
+Through Bandit Levels 0–10, I practised:
 
 - Connecting to a remote server using SSH.
 - Listing files and directories using "ls".
@@ -249,3 +250,4 @@ I learned how to decode Base64-encoded data using "base64 -d". I also practised 
 All practical work was performed only on the official OverTheWire Bandit practice range. No other systems were tested.
 
 Passwords have been omitted from this documentation for security.
+
