@@ -215,6 +215,23 @@ The sort command arranges lines, while uniq -u displays lines that occur only on
 - Command: `sort data.txt | uniq -u`
 - Learning: Learned how to identify unique lines.
 
+## Level 9 → Level 10
+
+**Command 1:**
+`ls`
+
+**Output:**
+`data.txt`
+
+**Command 2:**
+`strings data.txt`
+
+**Output:**
+Readable text strings, including the line containing the Level 10 password after a sequence of `=` characters.
+
+**What I learned:**
+The `strings` command extracts readable text from files containing non-text data.
+
 ## Level 10
 - Command: `strings data.txt | grep "=="`
 - Learning: Learned how to extract readable text from a file.
