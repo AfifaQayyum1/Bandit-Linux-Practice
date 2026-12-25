@@ -6,6 +6,21 @@ This file documents my practical work on OverTheWire Bandit.
 - Command: `ssh bandit0@bandit.labs.overthewire.org -p 2220`
 - Learning: Learned how to connect to a remote Linux machine using SSH.
 
+### Level 0 → Level 1
+
+**Command:**
+`ls`
+
+**Output:**
+`readme`
+
+**Command:**
+`cat readme`
+
+**Output:**
+Congratulations on your first steps into the bandit game!!
+
+**What I learned:** The ls command lists files, while cat displays file contents.
 ## Level 1
 - Command: `cat readme`
 - Learning: Learned how to read a file using the cat command.
