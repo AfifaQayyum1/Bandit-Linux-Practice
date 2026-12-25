@@ -95,6 +95,39 @@ The `ls -la` command displays hidden files, and `cd` changes directories.
 - Command: `cd inhere`
 - Learning: Learned how to navigate directories and find hidden files.
 
+## Level 4 → Level 5
+
+**Command 1:**
+`ls -la`
+
+**Output:**
+`inhere`
+
+**Command 2:**
+`cd inhere`
+
+**Command 3:**
+`ls -la`
+
+**Output:**
+Files from `-file00` to `-file09`.
+
+**Command 4:**
+`file ./*`
+
+**Output:**
+`-file07: ASCII text`
+All other files: data.
+
+**Command 5:**
+`cat ./-file07`
+
+**Output:**
+Password for Level 5 (not included for security).
+
+**What I learned:**
+The `file` command identifies file types. The `cat` command displays readable text.
+
 ## Level 5
 - Command: `file ./*`
 - Learning: Learned how to identify file types.
