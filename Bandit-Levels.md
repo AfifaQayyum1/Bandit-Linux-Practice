@@ -1,258 +1,251 @@
+
 # Bandit Levels 0–10
 
-This file documents my practical work on OverTheWire Bandit.
+## Introduction
 
-## Level 0
-- Command: `ssh bandit0@bandit.labs.overthewire.org -p 2220`
-- Learning: Learned how to connect to a remote Linux machine using SSH.
+This document records my practical learning through the OverTheWire Bandit Linux practice range. I completed the challenges from Level 0 to Level 10 and practised basic Linux commands.
 
-### Level 0 → Level 1
+For each level, I recorded the command used, its output, and what I learned.
 
-**Command:**
-`ls`
+---
 
-**Output:**
-`readme`
+## Level 0 – Login
 
-**Command:**
-`cat readme`
+### Command:
 
-**Output:**
-Congratulations on your first steps into the bandit game!!
+ssh bandit0@bandit.labs.overthewire.org -p 2220
 
-**What I learned:** The ls command lists files, while cat displays file contents.
-## Level 1
-- Command: `cat readme`
-- Learning: Learned how to read a file using the cat command.
+### Output:
+Successfully logged in to the Bandit server.
+
+### What I Learned:
+I learned how to connect to a remote Linux server using SSH and a custom port.
+
+---
+
+## Level 0 → Level 1
+
+### Commands:
+
+ls
+cat readme
+
+### Output:
+
+- "ls" displayed the file "readme".
+- "cat readme" displayed a welcome message and the next level's password.
+
+### What I Learned:
+I learned how to list files and read a text file using the "cat" command.
+
+---
 
 ## Level 1 → Level 2
 
-**Command 1:**
-`ls`
+### Commands:
 
-**Output:**
-`-`
+ls
+cat ./-
 
-**Command 2:**
-`cat ./-`
+### Output:
 
-**Output:**
-Password for Level 2 (not included for security).
+- "ls" displayed a file named "-".
+- "cat ./-" displayed the next level's password.
 
-**What I learned:**
-The `./` prefix allows us to access a file whose name is a hyphen (-).
-## Level 2
-- Command: `cat ./-`
-- Learning: Learned how to read a file with a special character in its name.
+## What I Learned:
+I learned how to read a file whose name is a special character by using "./".
+
+---
 
 ## Level 2 → Level 3
 
-**Command 1:**
-`ls`
+### Commands:
 
-**Output:**
-`--spaces in this filename--`
+ls
+cat ./"--spaces in this filename--"
 
-**Command 2:**
-`cat ./"--spaces in this filename--"`
+### Output:
 
-**Output:**
-Password for Level 3 (not included for security).
+- "ls" displayed a filename containing spaces.
+- "cat" displayed the next level's password.
 
-**What I learned:**
-Quotation marks and `./` help access files with spaces and special characters in their names.
-## Level 3
-- Command: `cat ./--spaces\ in\ this\ filename--`
-- Learning: Learned how to handle filenames containing spaces.
+### What I Learned:
+I learned how to access files with spaces in their names by using quotation marks.
+
+---
 
 ## Level 3 → Level 4
 
-**Command 1:**
-`ls -la`
+### Commands:
 
-**Output:**
-`inhere`
+ls -la
+cd inhere
+ls -la
+cat ./...Hiding-From-You
 
-**Command 2:**
-`cd inhere`
+### Output:
 
-**Command 3:**
-`ls -la`
+- "ls -la" displayed the directory "inhere".
+- Inside it, "ls -la" displayed a hidden file named "...Hiding-From-You".
+- "cat" displayed the next level's password.
 
-**Output:**
-`...Hiding-From-You`
+### What I Learned:
+I learned how to find hidden files using "ls -la" and change directories using "cd".
 
-**Command 4:**
-`cat ./...Hiding-From-You`
-
-**Output:**
-Password for Level 4 (not included for security).
-
-**What I learned:**
-The `ls -la` command displays hidden files, and `cd` changes directories.
-
-## Level 4
-- Command: `cd inhere`
-- Learning: Learned how to navigate directories and find hidden files.
+---
 
 ## Level 4 → Level 5
 
-**Command 1:**
-`ls -la`
+### Commands:
 
-**Output:**
-`inhere`
+ls -la
+cd inhere
+ls -la
+file ./*
+cat ./-file07
 
-**Command 2:**
-`cd inhere`
+### Output:
 
-**Command 3:**
-`ls -la`
+- The directory contained files named "-file00" through "-file09".
+- The "file" command identified "-file07" as ASCII text.
+- "cat ./-file07" displayed the next level's password.
 
-**Output:**
-Files from `-file00` to `-file09`.
+### What I Learned:
+I learned how to identify file types using the "file" command and read the correct file.
 
-**Command 4:**
-`file ./*`
-
-**Output:**
-`-file07: ASCII text`
-All other files: data.
-
-**Command 5:**
-`cat ./-file07`
-
-**Output:**
-Password for Level 5 (not included for security).
-
-**What I learned:**
-The `file` command identifies file types. The `cat` command displays readable text.
-
-## Level 5
-- Command: `file ./*`
-- Learning: Learned how to identify file types.
+---
 
 ## Level 5 → Level 6
 
-**Commands:**
-- `ls`
-- `cd inhere`
-- `find . -type f -size 1033c ! -executable`
-- `cat ./maybehere07/.file2`
+### Commands:
 
-**Output:**
-`./maybehere07/.file2`
+ls -la
+cd inhere
+ls
+find . -type f -size 1033c ! -executable
+cat ./maybehere07/.file2
 
-The file contained the password for Level 6 (not included for security).
+### Output:
 
-**What I learned:**
-The `find` command searches for files using conditions such as size and permissions.
+- The directory contained multiple folders.
+- The "find" command located "./maybehere07/.file2".
+- "cat" displayed the next level's password.
 
-## Level 6
-- Command: `find . -type f -size 1033c`
-- Learning: Learned how to search for files by size.
+### What I Learned:
+I learned how to search for files by size and exclude executable files using "find".
+
+---
 
 ## Level 6 → Level 7
 
-**Command:**
-`find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null`
+### Command:
 
-**Output:**
-`/var/lib/dpkg/info/bandit7.password`
+find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null
 
-**Command:**
-`cat /var/lib/dpkg/info/bandit7.password`
+### Output:
+### The command located:
+"/var/lib/dpkg/info/bandit7.password"
 
-**Output:**
-Password for Level 7 (not included for security).
+## Additional Command:
 
-**What I learned:**
-The find command can search files by owner, group and size. The `2>/dev/null` part hides error messages.
+cat /var/lib/dpkg/info/bandit7.password
 
-## Level 7
-- Command: `find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null`
-- Learning: Learned how to search files using ownership, group, and size.
+### Output:
+Displayed the next level's password.
+
+### What I Learned:
+I learned how to search the Linux filesystem using file ownership, group ownership, and file size. I also learned how to redirect error messages using "2>/dev/null".
+
+---
 
 ## Level 7 → Level 8
 
-**Command 1:**
-`ls`
+### Commands:
 
-**Output:**
-`data.txt`
+ls
+grep "millionth" data.txt
 
-**Command 2:**
-`grep "millionth" data.txt`
+### Output:
 
-**Output:**
-Line containing the word `millionth` and the Level 8 password (password not included).
+- "ls" displayed "data.txt".
+- "grep" found the line containing the word "millionth" and displayed the next level's password.
 
-**What I learned:**
-The grep command searches for specific words or patterns inside a file.
+### What I Learned:
+I learned how to search for specific words or patterns inside a file using "grep".
 
-## Level 8
-- Command: `grep "millionth" data.txt`
-- Learning: Learned how to search for specific text in a file.
+---
 
 ## Level 8 → Level 9
 
-**Command 1:**
-`ls`
+### Commands:
 
-**Output:**
-`data.txt`
+ls
+sort data.txt | uniq -u
 
-**Command 2:**
-`sort data.txt | uniq -u`
+### Output:
+The command displayed the unique line containing the next level's password.
 
-**Output:**
-One unique line containing the Level 9 password (not included).
+### What I Learned:
+I learned how to sort data and identify a line that appears only once using "sort" and "uniq -u".
 
-**What I learned:**
-The sort command arranges lines, while uniq -u displays lines that occur only once.
-
-## Level 9
-- Command: `sort data.txt | uniq -u`
-- Learning: Learned how to identify unique lines.
+---
 
 ## Level 9 → Level 10
 
-**Command 1:**
-`ls`
+### Commands:
 
-**Output:**
-`data.txt`
+ls
+strings data.txt
 
-**Command 2:**
-`strings data.txt`
+### Output:
+The "strings" command displayed readable text from the data file. A line after a sequence of "=" characters contained the next level's password.
 
-**Output:**
-Readable text strings, including the line containing the Level 10 password after a sequence of `=` characters.
+### What I Learned:
+I learned how to extract readable text from a file containing non-text data using the "strings" command.
 
-**What I learned:**
-The `strings` command extracts readable text from files containing non-text data.
+---
 
-## Level 10
-- Command: `strings data.txt | grep "=="`
-- Learning: Learned how to extract readable text from a file.
-- Also practiced: `base64 -d data.txt`
-- Learning: Learned how to decode Base64 data.
-  ## Final Learning Summary
+## Level 10 – Base64 Decoding
 
-Through Bandit Levels 0–10, I practiced Linux commands for file navigation, reading files, searching, identifying file types, filtering text, and decoding Base64 data.
+### Commands:
 
-All activities were performed only on the official OverTheWire Bandit practice range. No other systems were tested.
+ls
+ls -l
+file data.txt
+base64 -d data.txt
 
-## Level 10 - Additional File Information
+### Output:
 
-Command: `ls -l`
+- "ls" displayed "data.txt".
+- "ls -l" displayed file permissions and ownership information.
+- "file data.txt" identified the file as ASCII text.
+- "base64 -d data.txt" decoded the content and displayed the next level's password.
 
-Output: `-rw-r----- 1 bandit11 bandit10 69 data.txt`
+### What I Learned:
+I learned how to decode Base64-encoded data using "base64 -d". I also practised checking file permissions, ownership, and file types.
 
-Learning: Learned how Linux displays file ownership, permissions, and file size.
+---
 
-Command: `file data.txt`
+## Learning Summary
 
-Output: `data.txt: ASCII text`
+## Through Bandit Levels 0–10, I practised:
 
-Learning: Learned how to identify a file's type.
+- Connecting to a remote server using SSH.
+- Listing files and directories using "ls".
+- Reading files using "cat".
+- Finding hidden files using "ls -la".
+- Navigating directories using "cd".
+- Identifying file types using "file".
+- Searching files using "find".
+- Searching text using "grep".
+- Sorting data using "sort".
+- Finding unique lines using "uniq".
+- Extracting readable text using "strings".
+- Decoding Base64 data.
+- Understanding basic Linux file permissions and ownership.
+
+## Practice Scope
+
+All practical work was performed only on the official OverTheWire Bandit practice range. No other systems were tested.
+
+Passwords have been omitted from this documentation for security.
