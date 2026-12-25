@@ -65,6 +65,32 @@ Quotation marks and `./` help access files with spaces and special characters in
 - Command: `cat ./--spaces\ in\ this\ filename--`
 - Learning: Learned how to handle filenames containing spaces.
 
+## Level 3 → Level 4
+
+**Command 1:**
+`ls -la`
+
+**Output:**
+`inhere`
+
+**Command 2:**
+`cd inhere`
+
+**Command 3:**
+`ls -la`
+
+**Output:**
+`...Hiding-From-You`
+
+**Command 4:**
+`cat ./...Hiding-From-You`
+
+**Output:**
+Password for Level 4 (not included for security).
+
+**What I learned:**
+The `ls -la` command displays hidden files, and `cd` changes directories.
+
 ## Level 4
 - Command: `cd inhere`
 - Learning: Learned how to navigate directories and find hidden files.
