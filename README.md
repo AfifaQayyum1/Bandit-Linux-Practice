@@ -54,8 +54,6 @@ Detailed commands and learning notes for Bandit Levels 0–10 are available in [
 
 All practice was completed only on the official OverTheWire Bandit practice range.
 
-## Detailed Level Notes
+## Detailed Level Documentation
 
-For each level's commands, outputs, and learning notes, see [Bandit-Levels.md](Bandit-Levels.md).
-
-The documentation includes additional file information collected during Level 10.
+For commands, outputs, and learning details, see [Bandit Levels 0–10](Bandit-Levels.md).
