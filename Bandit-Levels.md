@@ -47,3 +47,8 @@ This file documents my practical work on OverTheWire Bandit.
 - Learning: Learned how to extract readable text from a file.
 - Also practiced: `base64 -d data.txt`
 - Learning: Learned how to decode Base64 data.
+  ## Final Learning Summary
+
+Through Bandit Levels 0–10, I practiced Linux commands for file navigation, reading files, searching, identifying file types, filtering text, and decoding Base64 data.
+
+All activities were performed only on the official OverTheWire Bandit practice range. No other systems were tested.
