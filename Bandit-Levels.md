@@ -25,6 +25,22 @@ Congratulations on your first steps into the bandit game!!
 - Command: `cat readme`
 - Learning: Learned how to read a file using the cat command.
 
+## Level 1 → Level 2
+
+**Command 1:**
+`ls`
+
+**Output:**
+`-`
+
+**Command 2:**
+`cat ./-`
+
+**Output:**
+Password for Level 2 (not included for security).
+
+**What I learned:**
+The `./` prefix allows us to access a file whose name is a hyphen (-).
 ## Level 2
 - Command: `cat ./-`
 - Learning: Learned how to read a file with a special character in its name.
