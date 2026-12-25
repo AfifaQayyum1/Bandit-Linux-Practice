@@ -1,22 +1,44 @@
-# Bandit-Linux-Practice
+Bandit Linux Practice
+
 My cybersecurity learning journey through OverTheWire Bandit challenges.
-##About the Project
 
-This project is part of my cybersecurity learning journey.
+About the Project
 
-I am using the OverTheWire Bandit practice range to learn Linux commands and basic cybersecurity concepts.
+This project is part of my cybersecurity learning journey. I used the OverTheWire Bandit practice range to learn Linux commands and basic cybersecurity concepts through hands-on practice.
 
-##Levels Completed
+What is Bandit?
 
-Bandit Levels 0–10.
+OverTheWire Bandit is a beginner-friendly Linux wargame designed to teach command-line skills, file handling, and basic security concepts.
 
-##Practice Scope
+Levels Completed (0–10)
 
-All work was performed only on the official OverTheWire Bandit practice range. No other systems were tested.
+Successfully practiced Bandit Levels 0–10.
 
-##Learning Objectives
+Commands Used
 
-- Understanding Linux commands.
-- Working with files and directories.
-- Learning about file permissions.
-- Practicing basic command-line operations.
+The following commands were practiced during the challenges:
+
+- "ssh" — connecting to remote Bandit levels.
+- "ls" and "ls -la" — listing files and directories.
+- "cat" — reading file contents.
+- "cd" — navigating directories.
+- "file" — identifying file types.
+- "find" — searching for files.
+- "grep" — finding specific text.
+- "sort" and "uniq" — sorting and identifying unique lines.
+- "strings" — extracting readable text.
+- "base64 -d" — decoding Base64 content.
+
+What I Learned
+
+- How to connect to remote Linux systems using SSH.
+- How to navigate Linux directories.
+- How to read files with different filenames.
+- How to identify hidden and human-readable files.
+- How to search files using specific conditions.
+- How to filter and process text.
+- How to decode Base64 data.
+
+Disclaimer
+
+All activities were performed only on the official OverTheWire Bandit practice environment for educational purposes. No unauthorized systems were accessed or tested.
