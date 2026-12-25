@@ -143,7 +143,7 @@ I learned how to search for files by size and exclude executable files using "fi
 find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null
 
 ### Output:
-The command located:
+the command located:
 "/var/lib/dpkg/info/bandit7.password"
 
 ## Additional Command:
